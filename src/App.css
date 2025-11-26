@@ -1,0 +1,124 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #121212; /* Dark Theme Background */
+  color: white;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 800px; /* Limits width on desktop */
+  min-height: 100vh;
+  padding: 20px;
+}
+
+header h1 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* Search Box Styles */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #555;
+  background-color: #1e1e1e;
+  color: white;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background-color: #ffca28; /* Amber color from your loading spinner */
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+/* Anime Card Styles */
+.anime-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.anime-card {
+  display: flex;
+  background-color: rgba(0, 0, 0, 0.54);
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 8px;
+  padding: 8px;
+  height: 136px;
+  box-sizing: border-box;
+}
+
+.image-container {
+  width: 90px;
+  height: 120px;
+  flex-shrink: 0;
+}
+
+.anime-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.info-container {
+  flex: 1;
+  padding-left: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.anime-title {
+  margin: 0;
+  font-size: 18px;
+  /* Max 2 lines with ellipsis */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.anime-stats p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.loader {
+  text-align: center;
+  color: #ffca28;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+.error-msg {
+  color: #ff5252;
+  text-align: center;
+  margin-top: 20px;
+}
